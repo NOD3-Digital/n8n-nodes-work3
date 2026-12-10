@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NOD3-Solutions/n8n-nodes-work3.git"
+    "url": "git+https://github.com/NOD3-Digital/n8n-nodes-work3.git"
   },
   "main": "index.js",
   "files": [
@@ -50,6 +50,6 @@
     "n8n-workflow": "*"
   },
   "bugs": {
-    "url": "https://github.com/NOD3-Solutions/n8n-nodes-work3/issues"
+    "url": "https://github.com/NOD3-Digital/n8n-nodes-work3/issues"
   }
 }
